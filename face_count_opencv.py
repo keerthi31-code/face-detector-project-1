@@ -6,7 +6,7 @@ face_cascade = cv2.CascadeClassifier(
 
 cap = cv2.VideoCapture(0, cv2.CAP_DSHOW)
 
-# ✅ ADD THIS CHECK
+# ADD THIS CHECK
 if not cap.isOpened():
     print("❌ Camera not opening")
     exit()
